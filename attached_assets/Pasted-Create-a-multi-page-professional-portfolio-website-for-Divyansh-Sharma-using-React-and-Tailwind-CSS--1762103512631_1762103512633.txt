@@ -1,0 +1,107 @@
+Create a multi-page professional portfolio website for Divyansh Sharma using React and Tailwind CSS (or any modern framework you prefer).
+
+🎨 Theme & Style:
+
+Dark modern minimalist theme with a space/galaxy-inspired background (subtle animated stars or gradient).
+
+Accent colors: Cyan (#00bcd4) and Purple (#7b1fa2)
+
+Fonts: Poppins for headings, Inter for body text
+
+Clean, responsive layout with smooth scroll and page transitions.
+
+Subtle hover and fade-in animations throughout.
+
+🧭 Pages & Sections:
+1. Home
+
+Prominently display Divyansh Sharma
+
+Tagline: “Aspiring App Developer | AI/ML Enthusiast”
+
+Circular profile photo placeholder
+
+Navigation bar linking to all pages (Home, About, Projects, Certifications, Resume, Contact)
+
+Buttons linking to:
+
+LinkedIn – placeholder link
+
+GitHub – placeholder link
+
+LeetCode – placeholder link
+
+Add a glowing “Download Resume” button (scrolls to or links to the Resume page / downloadable file)
+
+2. About
+
+Short bio describing interest in App Development, AI/ML, and Book Reading.
+
+Education:
+
+B.Tech (CSE), SKITM Indore (RGPV)
+
+12th (2021) – 83.00%
+
+10th (2019) – 89.3%
+
+Achievements:
+
+Qualified GATE 2024 (CS)
+
+Qualified GATE 2025 (DA)
+
+3. Projects
+
+Display projects in grid/card layout with hover effects.
+
+Each card should have a title, short description, tech stack, and GitHub link (use sample placeholders).
+
+Option for project screenshots or icons.
+
+4. Certifications
+
+Responsive grid layout of cards.
+
+Each card has certification title, issuing organization, and optional image/logo placeholder.
+
+5. Resume
+
+Section showing a brief summary (skills, interests).
+
+Prominent “Download Resume (PDF)” button.
+
+Use a placeholder file (resume.pdf) for now.
+
+6. Contact
+
+Contact form (Name, Email, Message).
+
+Include your social links (LinkedIn, GitHub, LeetCode).
+
+Add thank-you animation or alert on form submission.
+
+🧩 Extra Design Notes:
+
+Floating, sticky navbar with glow hover effect.
+
+Page transitions (fade or slide).
+
+Footer:
+
+© 2025 Divyansh Sharma. All Rights Reserved.
+
+
+Keep all code modular and commented for easy customization.
+
+Ensure the site is fully responsive on desktop, tablet, and mobile.
+
+💾 Optional Enhancements:
+
+Add smooth scroll-back-to-top button.
+
+Use a particle.js or CSS animation for stars in the background.
+
+Preload sections with subtle fade-up animations on scroll.
+
+Use icons from Font Awesome or Heroicons for social links.
